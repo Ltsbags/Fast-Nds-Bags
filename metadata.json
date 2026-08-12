@@ -1,0 +1,6 @@
+{
+  "name": "FAST NDS BAGS - Bag Manufacturer Mumbai",
+  "description": "Premium custom and bulk bag manufacturer based in Dharavi, Mumbai, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
